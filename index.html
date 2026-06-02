@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doa & Ikhtiar Reset Kit — 7 Hari Jalan Syar'i Menenangkan Hati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <style>
+    /* ── Variables ────────────────────────── */
+    :root {
+      --c-primary:   #23483B;
+      --c-primary-l: #2d5c4a;
+      --c-sage:      #6F8F7D;
+      --c-gold:      #C9A85D;
+      --c-gold-l:    #d9bb78;
+      --c-bg:        #FAFAF8;
+      --c-bg-alt:    #F2F0EB;
+      --c-text:      #2D2D2D;
+      --c-text-muted:#6B6B6B;
+      --c-white:     #FFFFFF;
+      --f-serif:     'Playfair Display', Georgia, serif;
+      --f-sans:      'DM Sans', system-ui, sans-serif;
+      --radius:      16px;
+      --radius-sm:   10px;
+      --max-w:       860px;
+      --max-w-sm:    560px;
+    }
+
+    /* ── Reset ────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--f-sans);
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--c-text);
+      background: var(--c-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ── Container ────────────────────────── */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .container-sm {
+      max-width: var(--max-w-sm);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── Buttons ──────────────────────────── */
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-family: var(--f-sans);
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: none;
+      text-align: center;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold {
+      background: var(--c-gold);
+      color: var(--c-primary);
+      animation: pulse-glow 3s infinite;
+    }
+    .btn-gold:hover { background: var(--c-gold-l); box-shadow: 0 8px 30px rgba(201,168,93,0.4); }
+    .btn-primary {
+      background: var(--c-primary);
+      color: var(--c-white);
+    }
+    .btn-primary:hover { background: var(--c-primary-l); box-shadow: 0 8px 30px rgba(35,72,59,0.35); }
+    .btn-white {
+      background: var(--c-white);
+      color: var(--c-primary);
+    }
+    .btn-white:hover { background: #f0f0f0; box-shadow: 0 8px 30px rgba(255,255,255,0.25); }
+    .btn-nav {
+      background: var(--c-gold);
+      color: var(--c-primary);
+      padding: 10px 22px;
+      font-size: 14px;
+    }
+    .btn-full { display: block; width: 100%; }
+
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 4px 20px rgba(201,168,93,0.2); }
+      50%       { box-shadow: 0 4px 32px rgba(201,168,93,0.5); }
+    }
+
+    /* ── Ornament divider ─────────────────── */
+    .ornament {
+      text-align: center;
+      color: var(--c-gold);
+      font-size: 18px;
+      letter-spacing: 12px;
+      margin: 0 auto;
+      opacity: 0.7;
+    }
+
+    /* ── Section base ─────────────────────── */
+    .section { padding: 80px 0; }
+    .section-white { background: var(--c-white); }
+    .section-bg { background: var(--c-bg); }
+    .section-alt { background: var(--c-bg-alt); }
+    .section-dark {
+      background: var(--c-primary);
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M30 0l3.09 9.51h10l-8.09 5.88 3.09 9.51L30 19.02l-8.09 5.88 3.09-9.51-8.09-5.88h10z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .section-label {
+      font-family: var(--f-sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--c-gold);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .section-headline {
+      font-family: var(--f-serif);
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--c-primary);
+      margin-bottom: 20px;
+    }
+    .section-headline.white { color: var(--c-white); }
+    .section-sub {
+      font-size: 16px;
+      color: var(--c-text-muted);
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+    .section-sub.white { color: rgba(255,255,255,0.75); }
+    .text-center { text-align: center; }
+
+    /* ── Animations ───────────────────────── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .fade-in:nth-child(1) { transition-delay: 0s; }
+    .fade-in:nth-child(2) { transition-delay: 0.1s; }
+    .fade-in:nth-child(3) { transition-delay: 0.2s; }
+    .fade-in:nth-child(4) { transition-delay: 0.3s; }
+
+    /* ── NAVBAR (removed) ────────────────── */
+    .nav-inner {
+      display: none;
+    }
+    .nav-brand {
+      font-family: var(--f-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: var(--c-white);
+      letter-spacing: 0.01em;
+    }
+
+    /* ── HERO ─────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: flex-end;
+      background-image: url('https://drive.google.com/thumbnail?id=11PK-LGkZgmx2qSQF3_tICGu-khiU0E8B&sz=w1200');
+      background-size: cover;
+      background-position: top center;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(35,72,59,0.05) 0%,
+        rgba(35,72,59,0.25) 35%,
+        rgba(35,72,59,0.80) 65%,
+        rgba(35,72,59,0.97) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 0 24px 80px;
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(201,168,93,0.2);
+      border: 1px solid rgba(201,168,93,0.4);
+      color: var(--c-gold);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .hero-headline {
+      font-family: var(--f-serif);
+      font-size: clamp(28px, 6vw, 52px);
+      font-weight: 700;
+      color: var(--c-white);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+    .hero-headline span { color: var(--c-gold); }
+    .hero-sub {
+      font-size: 16px;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.8;
+      margin-bottom: 32px;
+      max-width: 520px;
+    }
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .hero-trust span {
+      font-size: 13px;
+      color: rgba(255,255,255,0.65);
+    }
+    .hero-trust span::before { content: '✓ '; color: var(--c-gold); }
+
+    /* ── FOR WHO ──────────────────────────── */
+    .for-who-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin: 32px 0;
+    }
+    .for-who-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .for-who-list li::before {
+      content: '◆';
+      color: var(--c-gold);
+      font-size: 10px;
+      flex-shrink: 0;
+      margin-top: 6px;
+    }
+    .reassurance {
+      background: var(--c-bg-alt);
+      border-left: 4px solid var(--c-gold);
+      padding: 20px 24px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 15px;
+      font-style: italic;
+      color: var(--c-primary);
+    }
+
+    /* ── PROBLEM ──────────────────────────── */
+    .problem-grid {
+      display: grid;
+      gap: 40px;
+      align-items: center;
+    }
+    .problem-img {
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      max-height: 420px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .problem-quote {
+      border-left: 3px solid var(--c-gold);
+      padding: 16px 20px;
+      margin: 28px 0 0;
+      font-family: var(--f-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: var(--c-primary);
+      background: rgba(201,168,93,0.07);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    /* ── METHOD ───────────────────────────── */
+    .method-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 48px;
+    }
+    .method-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+    }
+    .method-num {
+      font-family: var(--f-serif);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--c-gold);
+      line-height: 1;
+      margin-bottom: 10px;
+      opacity: 0.85;
+    }
+    .method-title {
+      font-family: var(--f-serif);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--c-white);
+      margin-bottom: 8px;
+    }
+    .method-desc {
+      font-size: 14px;
+      color: rgba(255,255,255,0.68);
+      line-height: 1.65;
+    }
+
+    /* ── HOW IT WORKS ─────────────────────── */
+    .steps {
+      display: grid;
+      gap: 28px;
+      margin-top: 40px;
+    }
+    .step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .step-num {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--c-primary);
+      color: var(--c-white);
+      font-family: var(--f-serif);
+      font-weight: 700;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-body { flex: 1; }
+    .step-title {
+      font-family: var(--f-sans);
+      font-weight: 600;
+      font-size: 16px;
+      color: var(--c-primary);
+      margin-bottom: 4px;
+    }
+    .step-desc { font-size: 15px; color: var(--c-text-muted); }
+
+    /* ── WHAT YOU GET ─────────────────────── */
+    .mockup-wrap {
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: 0 16px 48px rgba(35,72,59,0.18);
+    }
+    .mockup-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .product-cards {
+      display: grid;
+      gap: 16px;
+    }
+    .product-card {
+      background: var(--c-white);
+      border-radius: var(--radius);
+      padding: 24px 24px 24px 20px;
+      border-left: 5px solid var(--c-gold);
+      box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+    }
+    .product-icon { font-size: 28px; margin-bottom: 8px; }
+    .product-title {
+      font-family: var(--f-serif);
+      font-weight: 600;
+      font-size: 18px;
+      color: var(--c-primary);
+      margin-bottom: 8px;
+    }
+    .product-desc { font-size: 14px; color: var(--c-text-muted); line-height: 1.7; }
+    .product-quote {
+      margin-top: 40px;
+      background: var(--c-bg);
+      border-radius: var(--radius);
+      padding: 24px;
+      border-left: 4px solid var(--c-gold);
+      font-family: var(--f-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: var(--c-primary);
+      line-height: 1.75;
+    }
+
+    /* ── PRICING ──────────────────────────── */
+    .price-block {
+      background: var(--c-white);
+      border-radius: 24px;
+      padding: 48px 32px;
+      text-align: center;
+      box-shadow: 0 8px 48px rgba(35,72,59,0.12);
+      border: 1px solid rgba(35,72,59,0.08);
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .price-label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--c-sage);
+      margin-bottom: 16px;
+    }
+    .price-old {
+      font-size: 18px;
+      color: var(--c-text-muted);
+      text-decoration: line-through;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .price-main {
+      font-family: var(--f-serif);
+      font-size: clamp(42px, 10vw, 62px);
+      font-weight: 700;
+      color: var(--c-primary);
+      display: block;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .price-save {
+      display: inline-block;
+      background: rgba(201,168,93,0.15);
+      color: var(--c-gold);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 50px;
+      margin-bottom: 32px;
+    }
+    .trust-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 24px;
+      text-align: left;
+    }
+    .trust-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--c-text-muted);
+    }
+    .trust-list li::before {
+      content: '✓';
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      background: rgba(35,72,59,0.1);
+      color: var(--c-primary);
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ── CLOSING ──────────────────────────── */
+    .closing {
+      position: relative;
+      padding: 100px 0;
+      background-image: url('https://drive.google.com/thumbnail?id=1rb20djki8U4HPxog_xwL0sfppv0A9XBL&sz=w1200');
+      background-size: cover;
+      background-position: center top;
+    }
+    .closing-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(35,72,59,0.55) 0%,
+        rgba(35,72,59,0.92) 100%
+      );
+    }
+    .closing-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 0 24px;
+    }
+    .closing-quote {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      font-family: var(--f-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.75;
+      margin: 40px auto 0;
+      max-width: 480px;
+    }
+
+    /* ── FAQ ──────────────────────────────── */
+    .faq-list { display: grid; gap: 12px; margin-top: 40px; }
+    .faq-item {
+      border: 1px solid rgba(35,72,59,0.12);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--c-white);
+    }
+    .faq-q {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 24px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--f-sans);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--c-primary);
+      text-align: left;
+    }
+    .faq-icon {
+      font-size: 20px;
+      color: var(--c-gold);
+      flex-shrink: 0;
+      transition: transform 0.3s;
+      font-weight: 300;
+    }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+      font-size: 15px;
+      color: var(--c-text-muted);
+      line-height: 1.75;
+    }
+    .faq-item.open .faq-a { max-height: 200px; padding: 0 24px 20px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    /* ── FINAL CTA ────────────────────────── */
+    .final-cta {
+      background: var(--c-primary);
+      padding: 80px 0;
+      text-align: center;
+    }
+    .final-cta-price {
+      margin: 8px 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .final-cta-price s {
+      font-size: 18px;
+      color: rgba(255,255,255,0.45);
+    }
+    .final-cta-price strong {
+      font-family: var(--f-serif);
+      font-size: 36px;
+      color: var(--c-gold);
+    }
+
+    /* ── FOOTER ───────────────────────────── */
+    footer {
+      background: #1a3a2e;
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 13px;
+      color: rgba(255,255,255,0.35);
+    }
+
+    /* ── FLOATING BAR (mobile) ────────────── */
+    .floating-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 190;
+      background: var(--c-white);
+      box-shadow: 0 -4px 24px rgba(0,0,0,0.12);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    .floating-bar.show { transform: translateY(0); }
+    .floating-bar .fl-price s { font-size: 12px; color: var(--c-text-muted); display: block; }
+    .floating-bar .fl-price strong { font-family: var(--f-serif); font-size: 22px; color: var(--c-primary); font-weight: 700; }
+    .floating-bar .btn { padding: 12px 24px; font-size: 14px; flex-shrink: 0; }
+
+    /* ── RESPONSIVE ───────────────────────── */
+    @media (min-width: 640px) {
+      .method-grid { grid-template-columns: 1fr 1fr; }
+      .product-cards { grid-template-columns: 1fr 1fr 1fr; }
+      .floating-bar { max-width: 860px; left: 50%; right: auto; transform: translateX(-50%) translateY(100%); width: 100%; border-radius: 16px 16px 0 0; padding: 14px 32px; }
+      .floating-bar.show { transform: translateX(-50%) translateY(0); }
+    }
+    @media (min-width: 768px) {
+      .section { padding: 100px 0; }
+      .problem-grid { grid-template-columns: 1fr 1fr; }
+      .problem-img { max-height: none; }
+      .hero-content { padding-bottom: 100px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">✦ Panduan Syar'i 7 Hari</div>
+    <h1 class="hero-headline">
+      Hati Tenang,<br>Pikiran Tertata,<br><span>Ikhtiar Jalan</span>
+    </h1>
+    <p class="hero-sub">
+      Untuk Muslimah yang udah banyak berdoa tapi masih gelisah — bukan karena kurang iman. Tapi karena belum ada jalan yang cukup jelas dan cukup pas untuk kondisimu.
+    </p>
+    <a href="#cta" class="btn btn-gold">Ya, Saya Mau Mulai Reset →</a>
+    <div class="hero-trust">
+      <span>7 hari, 15 menit sehari</span>
+      <span>3 produk dalam 1 paket</span>
+      <span>Akses seumur hidup</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="problem-grid">
+      <div class="fade-in">
+        <img class="problem-img"
+          src="https://drive.google.com/thumbnail?id=1s0rAAqzAxF_7euHSDP5FMFNz3W8DU0BM&sz=w1200"
+          alt="Muslimah yang sedang berjuang"
+          loading="lazy">
+      </div>
+      <div class="fade-in">
+        <span class="section-label">Masalah sebenarnya</span>
+        <h2 class="section-headline">Kenapa Lega-nya Selalu Cepat Padam?</h2>
+        <p class="section-sub" style="margin-bottom:16px">
+          Bukan karena doa kamu salah. Bukan karena Allah tidak mendengar.
+        </p>
+        <p class="section-sub" style="margin-bottom:16px">
+          Tapi kebanyakan dari kita langsung lompat ke action saat hati masih kacau. Atau terus berdoa tanpa pernah bongkar isi kepala yang udah penuh. Atau paham tawakkal sebagai "pasrah aja" — padahal tawakkal yang sesungguhnya itu aktif.
+        </p>
+        <p class="section-sub">
+          Hasilnya? Lega sebentar, lalu berat lagi. Terus berulang. Sampai capek sendiri.
+        </p>
+        <div class="problem-quote">
+          "Aku kira yang bermasalah itu imanku. Ternyata yang kurang adalah cara aku membawa beban — dan cara aku menyerahkannya kepada Allah."
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-label">Metodenya</span>
+      <h2 class="section-headline white" style="max-width:520px;margin:0 auto 16px">
+        Sakinah Reset Method — 4 Gerakan Hati, Diurutkan dengan Benar
+      </h2>
+      <p class="section-sub white" style="max-width:480px;margin:0 auto">
+        Bukan metode yang terlihat canggih. Tapi urutannya yang menentukan apakah perubahannya bertahan atau cepat padam.
+      </p>
+    </div>
+    <div class="method-grid">
+      <div class="method-card fade-in">
+        <div class="method-num">01</div>
+        <div class="method-title">Tunduk</div>
+        <p class="method-desc">Berhenti merasa harus mengontrol semua hasil sendiri. Ini fondasi — tanpa ini, semua langkah berikutnya terasa dipaksakan.</p>
+      </div>
+      <div class="method-card fade-in">
+        <div class="method-num">02</div>
+        <div class="method-title">Tenang</div>
+        <p class="method-desc">Bangun ketenangan yang cukup lewat zikir dan jeda sadar. Keputusan yang baik nggak bisa lahir dari posisi panik.</p>
+      </div>
+      <div class="method-card fade-in">
+        <div class="method-num">03</div>
+        <div class="method-title">Tertata</div>
+        <p class="method-desc">Keluarkan dan pilah isi kepala. Ketakutan dipisah dari fakta, hajat dipisah dari asumsi, ikhtiar dipisah dari yang harus diserahkan kepada Allah.</p>
+      </div>
+      <div class="method-card fade-in">
+        <div class="method-num">04</div>
+        <div class="method-title">Bergerak</div>
+        <p class="method-desc">Ambil satu langkah ikhtiar kecil yang nyata. Bukan dari tekanan, tapi dari kejelasan yang sudah dibangun di langkah-langkah sebelumnya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-bg">
+  <div class="container-sm">
+    <div class="text-center fade-in">
+      <span class="section-label">Cara mainnya</span>
+      <h2 class="section-headline">Gampang — dan Bisa Langsung Dimulai Hari Ini</h2>
+    </div>
+    <div class="steps">
+      <div class="step fade-in">
+        <div class="step-num">0</div>
+        <div class="step-body">
+          <div class="step-title">Hari 0 — Tulis satu hajat utama</div>
+          <div class="step-desc">Set niat dan hajat yang mau dibawa selama 7 hari. Baca komitmen lembut sebelum mulai. Cuma 5 menit.</div>
+        </div>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">Hari 1–7 — 10–15 menit per hari</div>
+          <div class="step-desc">Tiap hari punya fokusnya sendiri. Baca, praktikkan, isi jawaban singkat. Habis Subuh, habis Isya, kapan pun ada jeda — bebas.</div>
+        </div>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">Setiap hari — Journal + kartu referensi menemani</div>
+          <div class="step-desc">Bukan form kosong yang harus diisi dari nol — sudah berisi konten siap pakai, tinggal jalankan dan centang.</div>
+        </div>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">Hari 7 — Susun Tawakkal Plan 30 Hari</div>
+          <div class="step-desc">Biar yang sudah dibangun nggak padam begitu prosesnya selesai. Keluar dari 7 hari dengan arah yang jelas.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-label">Yang kamu dapat</span>
+      <h2 class="section-headline">Tiga Produk, Satu Paket — Langsung Bisa Dipakai</h2>
+    </div>
+    <div class="mockup-wrap fade-in">
+      <img
+        src="https://drive.google.com/thumbnail?id=1MPEOpB9saZbz2DxPqoEUbnXoYeuylItM&sz=w1200"
+        alt="Mockup produk Doa & Ikhtiar Reset Kit"
+        loading="lazy">
+    </div>
+    <div class="product-cards">
+      <div class="product-card fade-in">
+        <div class="product-icon">📗</div>
+        <div class="product-title">Ebook Utama</div>
+        <p class="product-desc">58 halaman, 9 bab. Panduan 7 hari lengkap — dari kenapa hati bisa terasa penuh, cara kerja metode, sampai Doa Personal Builder, latihan zikir 3 menit, dan Tawakkal Plan 30 Hari.</p>
+      </div>
+      <div class="product-card fade-in">
+        <div class="product-icon">📘</div>
+        <div class="product-title">Sakinah Reset Journal</div>
+        <p class="product-desc">Workbook harian Hari 0–7. Bukan form kosong — sudah berisi referensi, tabel siap pakai, checklist tracker, sampai worksheet bedain wilayahmu dan wilayah Allah.</p>
+      </div>
+      <div class="product-card fade-in">
+        <div class="product-icon">📙</div>
+        <div class="product-title">Doa &amp; Ikhtiar Quick Cards</div>
+        <p class="product-desc">7 kartu referensi yang bisa dibuka kapan pun hati mulai gelisah. Script hati tenang, kartu zikir, doa pendek, kalimat penyerahan per situasi, dan kartu reset ulang.</p>
+      </div>
+    </div>
+    <div class="product-quote fade-in">
+      "Bonusnya yang paling sering aku buka. Kartu kalimat penyerahannya aku tempel di meja — tiap overthinking datang, baca dua kalimat, langsung ada yang bergeser."
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section section-white" id="cta">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:40px">
+      <span class="section-label">Ambil sekarang</span>
+      <h2 class="section-headline">Mulai Resetmu Hari Ini</h2>
+    </div>
+    <div class="price-block fade-in">
+      <div class="price-label">Harga Paket — 3 Produk Sekaligus</div>
+      <span class="price-old">Rp 297.000</span>
+      <span class="price-main">Rp 127.000</span>
+      <span class="price-save">Hemat Rp 170.000 (57% off)</span>
+      <a href="#" class="btn btn-primary btn-full" style="font-size:17px;padding:18px 32px">
+        Ya, Saya Mau Mulai Reset Sekarang →
+      </a>
+      <ul class="trust-list">
+        <li>Akses seumur hidup — tidak ada biaya bulanan</li>
+        <li>Tiga produk langsung tersedia setelah bayar</li>
+        <li>Bisa dibuka di HP, tablet, atau laptop kapan saja</li>
+        <li>Bisa dimulai kapan pun — tidak ada jadwal kelas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHO -->
+<section class="section section-bg">
+  <div class="container-sm">
+    <div class="fade-in">
+      <span class="section-label">Ini buat siapa?</span>
+      <h2 class="section-headline">Ini Buat Kamu Kalau...</h2>
+    </div>
+    <ul class="for-who-list">
+      <li class="fade-in">Udah sering doa, tapi hati masih gaduh juga</li>
+      <li class="fade-in">Ngerti teori tawakkal, tapi nggak tahu caranya yang konkret</li>
+      <li class="fade-in">Overthinking susah berhenti — terutama menjelang tidur</li>
+      <li class="fade-in">Hidup terasa stuck tapi nggak tahu harus mulai dari mana</li>
+      <li class="fade-in">Udah capek dengerin "sabar" tanpa tahu cara sabarnya yang beneran</li>
+    </ul>
+    <div class="reassurance fade-in">
+      Nggak ada yang salah denganmu. Yang kurang bukan iman atau usahamu — yang kurang adalah <strong>urutan yang benar</strong>. Mulai dari mana, sebelum pindah ke langkah berikutnya.
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="closing-overlay"></div>
+  <div class="closing-content">
+    <div class="container-sm fade-in">
+      <span class="section-label" style="color:var(--c-gold)">Sebelum kamu tutup halaman ini</span>
+      <h2 class="section-headline white" style="max-width:440px;margin:0 auto 20px">
+        Hati yang Terus Kembali kepada Allah Tidak Pernah Sia-Sia
+      </h2>
+      <p class="section-sub white" style="max-width:420px;margin:0 auto 32px">
+        Yang paling sering berubah setelah 7 hari bukan semua masalah langsung selesai. Tapi ada sesuatu yang bergeser — doa yang mulai terasa berbeda, dan satu langkah ikhtiar yang akhirnya beneran diambil.
+      </p>
+      <a href="#cta" class="btn btn-gold">Ya, Saya Mau Mulai Reset →</a>
+      <div class="closing-quote">
+        "Yang paling ngena itu pas bedain mana wilayahku dan mana wilayah Allah. Baru sadar — aku selama ini capek karena mikul yang bukan bagianku."
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-bg">
+  <div class="container-sm">
+    <div class="text-center fade-in">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-headline">Sebelum Kamu Putuskan</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item fade-in">
+        <button class="faq-q" aria-expanded="false">
+          Ini beda apa sama kajian atau konten Islamic self-help biasa?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Kajian ngajarin "apa." Panduan ini ngajarin "gimana" — langkah konkret, berurutan, 15 menit sehari. Bukan teori, tapi sistem yang bisa langsung dijalankan dari hari pertama.</div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" aria-expanded="false">
+          Kondisiku lagi berat banget. Masih cocok?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Justru untuk kondisi itu. Ada mode 3 menit untuk hari yang paling berat sekalipun. Kamu nggak butuh kondisi sempurna untuk mulai — cukup mau kembali.</div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" aria-expanded="false">
+          Formatnya apa? Perlu aplikasi khusus?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">PDF digital. Langsung unduh setelah bayar. Bisa dibuka di HP, tablet, atau laptop — tidak perlu aplikasi khusus. Bisa disimpan dan dibuka kapan saja.</div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" aria-expanded="false">
+          Bonusnya terpisah atau satu paket?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Satu paket. Setelah bayar, tiga produk langsung tersedia semua — ebook utama, Sakinah Reset Journal, dan Doa & Ikhtiar Quick Cards.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container-sm fade-in">
+    <span class="section-label">Terakhir</span>
+    <h2 class="section-headline white" style="max-width:400px;margin:0 auto">
+      Kamu Nggak Harus Sempurna untuk Mulai. Cukup Mau Kembali.
+    </h2>
+    <div class="final-cta-price">
+      <s>Rp 297.000</s>
+      <strong>Rp 127.000</strong>
+    </div>
+    <a href="#cta" class="btn btn-gold" style="font-size:17px;padding:18px 36px">
+      Ya, Saya Mau Mulai Reset Sekarang →
+    </a>
+    <p style="margin-top:16px;font-size:13px;color:rgba(255,255,255,0.45)">
+      ✓ Akses seumur hidup &nbsp;·&nbsp; ✓ Langsung unduh &nbsp;·&nbsp; ✓ Tanpa biaya bulanan
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Rewin Digital Kreatif. Semua hak dilindungi.</p>
+</footer>
+
+<!-- FLOATING BAR (mobile) -->
+<div class="floating-bar" id="floatingBar">
+  <div class="fl-price">
+    <s>Rp 297.000</s>
+    <strong>Rp 127.000</strong>
+  </div>
+  <a href="#cta" class="btn btn-primary">Mulai Reset →</a>
+</div>
+
+<script>
+  /* Floating bar */
+  const floatingBar = document.getElementById('floatingBar');
+  const hero = document.getElementById('hero');
+  const finalCta = document.querySelector('.final-cta');
+  const observer2 = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.target === hero && !e.isIntersecting) floatingBar.classList.add('show');
+      if (e.target === hero && e.isIntersecting) floatingBar.classList.remove('show');
+      if (e.target === finalCta && e.isIntersecting) floatingBar.classList.remove('show');
+    });
+  }, { threshold: 0.1 });
+  observer2.observe(hero);
+  observer2.observe(finalCta);
+
+  /* Fade-in on scroll */
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+      btn.setAttribute('aria-expanded', !isOpen);
+    });
+  });
+</script>
+
+</body>
+</html>
